@@ -1,0 +1,26 @@
+Repeated measurements 1
+Source shape, missing cells and duplicate keys (150, 5) (0, 0)
+float64    4
+object     1
+Name: count, dtype: int64
+       sepal length (cm)  petal length (cm)
+count            150.000            150.000
+mean               5.843              3.758
+std                0.828              1.765
+min                4.300              1.000
+25%                5.100              1.600
+50%                5.800              4.350
+75%                6.400              5.100
+max                7.900              6.900
+Correlation 0.8718
+Above median 75
+SELECT segment,count(*) AS n,avg("petal length (cm)") AS mean_value FROM records GROUP BY segment ORDER BY segment
+   segment  n  mean_value
+    setosa 50       1.462
+versicolor 50       4.260
+ virginica 50       5.552
+setosa within-group r 0.267
+versicolor within-group r 0.754
+virginica within-group r 0.864
+Mean gap and percentile interval 1.2920000000000007 [1.098 1.488]
+Test accuracy 0.9555555555555556

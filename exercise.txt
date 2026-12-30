@@ -1,0 +1,4 @@
+Sample variance of group sizes 0.0
+Probability of first group under uniform row sampling 0.3333
+Most frequent groups ['setosa', 'versicolor', 'virginica']
+Unique labels 3
